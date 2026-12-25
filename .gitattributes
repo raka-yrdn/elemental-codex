@@ -1,0 +1,3 @@
+*.mrpack binary
+*.jar binary
+* text=auto
