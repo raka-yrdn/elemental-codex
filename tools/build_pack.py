@@ -4,9 +4,10 @@ Mods hosted on Modrinth are referenced by URL and hash (nothing is re-uploaded).
 MODS.md for manual download. Only configs, quests, datapacks and this pack's own mod go into overrides/."""
 import hashlib, json, re, sys, zipfile, tomllib, urllib.request, urllib.parse
 from pathlib import Path
-R = Path(__file__).resolve().parents[1]; G = Path(sys.argv[1]); VER = "1.0.0"
-SKIP = re.compile(r"(^config/jei/(world|server)/|\.bak|\.old$|/server_profiles/|resourceful-config-web\.json)", re.I)
-OWN = "zzz_raka*.jar"   # this pack's quest UI mod and two small local fixes
+R = Path(__file__).resolve().parents[1]; G = Path(sys.argv[1]); VER = "1.1.0"
+SKIP = re.compile(r"(^config/jei/(world|server)/|^config/(ali|aci)/|\.bak|\.old$|/server_profiles/|resourceful-config-web\.json)", re.I)
+OWN = "zzz_raka*.jar"   # this pack's quest UI mod and small local fixes
+PRIVATE = ("zzz_raka_lan_offline.jar",)   # turns the account check off for a home LAN game: never published
 SHADERS = ("ComplementaryReimagined_r5.10.1.zip", "Solas Shader V3.10.zip")
 
 def api(url, body=None):
@@ -57,7 +58,8 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for p in sorted((G / d).rglob("*")):
             rel = p.relative_to(G).as_posix()
             if p.is_file() and not SKIP.search(rel): z.write(p, "overrides/" + rel)
-    for p in sorted((G / "mods").glob(OWN)): z.write(p, "overrides/mods/" + p.name)
+    for p in sorted((G / "mods").glob(OWN)):
+        if p.name not in PRIVATE: z.write(p, "overrides/mods/" + p.name)
     z.writestr("overrides/options.txt", re.sub(r"(?m)^lastServer:.*$", "lastServer:", opts))
 
 def table(rows): return ["| Name | License | File |", "|---|---|---|"] + [f"| [{n}]({u}) | {l} | `{f}` |" for n, u, l, f, *_ in sorted(rows, key=lambda r: r[0].lower())]

@@ -1,14 +1,16 @@
-# Contents of Elemental Codex 1.0.0
+# Contents of Elemental Codex 1.1.0
 
 All credit for these mods and packs goes to their authors. Nothing below is re-hosted in this repository.
 
-## Add these 20 by hand
+## Add these 22 by hand
 
 They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact file name** and put it in the instance's `mods/` (or `resourcepacks/`) folder. **FTB Quests, FTB Library and FTB Teams are required** for the story.
 
 | Name | License | File |
 |---|---|---|
 | [AAA Particles](https://www.curseforge.com/minecraft/search?class=mc-mods&search=AAA%20Particles) | MIT | `aaa_particles-neoforge-1.21.1-2.3.4.jar` |
+| [Alexs Delight](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Alexs%20Delight) | All Rights Reserved | `alexsdelight-1.6.jar` |
+| [Apotheosis Create](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Apotheosis%20Create) | Not specified | `apotheosis_create-1.1.1-neoforge-1.21.1.jar` |
 | [Basic Night Vision Goggles](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Basic%20Night%20Vision%20Goggles) | All Rights Reserved | `basic_nvg-1.1.2-neoforge-1.21.1.jar` |
 | [Cupboard](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Cupboard) | ARR | `cupboard-1.21.1-4.4.jar` |
 | [Dynamic Difficulty](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Dynamic%20Difficulty) | ARR | `dynamic_difficulty-neoforge-1.3.8+1.21.1.jar` |
@@ -29,7 +31,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [The Aether](https://www.curseforge.com/minecraft/search?class=mc-mods&search=The%20Aether) | Assets: All Rights Reserved; Code: LGPL-3.0 | `aether-1.21.1-1.5.10-neoforge.jar` |
 | [Uranus](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Uranus) | LGPL-3.0 | `uranus-3.0-1.21.1-neoforge.jar` |
 
-## Mods downloaded automatically (172)
+## Mods downloaded automatically (174)
 
 | Name | License | File |
 |---|---|---|
@@ -91,6 +93,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Curios API](https://modrinth.com/project/curios) | LGPL-3.0-or-later | `curios-neoforge-9.6.1+1.21.1.jar` |
 | [Deeper and Darker](https://modrinth.com/project/deeperdarker) | AGPL-3.0-only | `deeperdarker-neoforge-1.21.1-1.4.1.jar` |
 | [Dynamic FPS](https://modrinth.com/project/dynamic-fps) | MIT | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` |
+| [e4mc](https://modrinth.com/project/e4mc) | MIT | `e4mc-neoforge-6.2.3.jar` |
 | [Easy Villagers](https://modrinth.com/project/easy-villagers) | All-Rights-Reserved | `easy-villagers-neoforge-1.21.1-1.1.49.jar` |
 | [Elysium API](https://modrinth.com/project/elysium-api) | GPL-2.0-only | `ElysiumAPI-1.21.1-2.0.1.jar` |
 | [Elytra Slot](https://modrinth.com/project/elytra-slot) | LGPL-3.0-or-later | `elytraslot-neoforge-9.0.2+1.21.1.jar` |
@@ -121,7 +124,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Immersive Messages API](https://modrinth.com/project/immersive-messages-api) | Tonis-MMC-License | `immersivemessages-2.0.1+1.21.1-neoforge.jar` |
 | [Immersive Ores](https://modrinth.com/project/immersive-ores) | All-Rights-Reserved | `immersiveores-1.21.1-1.2.1.jar` |
 | [Incendium Better Combat Addon](https://modrinth.com/project/ibca) | MIT | `ibca-1.0.jar` |
-| [Incendium Legacy](https://modrinth.com/project/incendium) | Stardust-Labs-License | `Incendium_1.21.x_v5.4.4.jar` |
+| [Incendium Legacy](https://modrinth.com/project/incendium-legacy) | Stardust-Labs-License | `Incendium_1.21.x_v5.4.4.jar` |
 | [Integrated API](https://modrinth.com/project/integrated-api) | AGPL-3.0-only | `integrated_api-neoforge-1.21.1-1.10.1.jar` |
 | [Integrated Catalcysm](https://modrinth.com/project/integrated-catalcysm) | All-Rights-Reserved | `integrated_cataclysm-1.0.6+1.21.1-neoforge.jar` |
 | [Iris Shaders](https://modrinth.com/project/iris) | LGPL-3.0-only | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
@@ -175,6 +178,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Resourceful Lib](https://modrinth.com/project/resourceful-lib) | MIT | `resourcefullib-neoforge-1.21-3.0.12.jar` |
 | [ScalableLux](https://modrinth.com/project/scalablelux) | LGPL-3.0-only | `ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar` |
 | [Searchables](https://modrinth.com/project/searchables) | MIT | `Searchables-neoforge-1.21.1-1.0.2.jar` |
+| [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) | All-Rights-Reserved | `voicechat-neoforge-1.21.1-2.6.22.jar` |
 | [Simply More](https://modrinth.com/project/simplymore) | All-Rights-Reserved | `simplymore-forge-1.3.0_alpha.jar` |
 | [Simply Swords](https://modrinth.com/project/simply-swords) | Custom | `simplyswords-neoforge-1.70.2-1.21.1.jar` |
 | [Simply Tooltips](https://modrinth.com/project/simply-tooltips) | Timefall-Development-License-1.2 | `SimplyTooltips-neoforge-0.1.5.jar` |
@@ -206,7 +210,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [YUNG's Better Strongholds](https://modrinth.com/project/yungs-better-strongholds) | LGPL-3.0-only | `YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar` |
 | [Zeta](https://modrinth.com/project/zeta) | CC-BY-NC-SA-3.0 | `Zeta-1.1-41.jar` |
 
-## Resource packs (6)
+## Resource packs (9)
 
 | Name | License | File |
 |---|---|---|
@@ -216,6 +220,9 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Low On Fire](https://modrinth.com/project/low-on-fire) | All-Rights-Reserved | `LowOnFire v26.2§8.zip` |
 | [Refined Buckets](https://modrinth.com/project/refined-buckets) | All-Rights-Reserved | `Refined Buckets 3.0.zip` |
 | [Whimscape](https://modrinth.com/project/whimscape) | All-Rights-Reserved | `Whimscape_1.20.2-1.21.11_r7.zip` |
+| [Whimscape + Exploration](https://modrinth.com/project/whimscape-exploration) | LGPL-3.0-only | `Whimscape x Exploration v2.1.zip` |
+| [Whimscape x Sophisticated](https://modrinth.com/project/whimscape-x-sophisticated) | GPL-3.0-or-later | `Whimscape x Sophisticated_2.0.zip` |
+| [Whimscape x Tom's Simple Storage](https://modrinth.com/project/whimscape-x-toms-simple-storage) | All-Rights-Reserved | `Whimscape x Tom's Simple Storage 1.0.zip` |
 
 ## Shader packs (2)
 
