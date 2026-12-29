@@ -188,9 +188,9 @@ def banner(lg):
     actor(cv, "wither", 1720, 1060, 330, (190, 150, 255), haze=.55, hazecol=hz)
     actor(cv, "ender_dragon", 1285, 985, 330, (255, 160, 190), haze=.38, hazecol=(96, 44, 92), halo=(190, 70, 150))
     ridge(cv, 1180, 70, 32, (54, 26, 58, 255), 11)
-    # dragons
-    actor(cv, "fire_dragon", 400, 800, 470, (255, 190, 90), halo=(255, 80, 20), rimdir=(1, -1), bright=1.15, rot=-6)
-    actor(cv, "ice_dragon", 2170, 790, 440, (210, 250, 255), mirror=True, halo=(70, 160, 255), rimdir=(-1, -1), bright=1.02, rot=6)
+    # sky bosses: the Dead God and the Starlight Golem
+    actor(cv, "dead_god", 400, 830, 540, (255, 130, 110), halo=(230, 40, 50), rimdir=(1, -1), bright=1.3, rot=-6)
+    actor(cv, "starlight_golem", 2170, 790, 430, (210, 250, 255), mirror=True, halo=(70, 160, 255), rimdir=(-1, -1), bright=1.08, rot=6)
     radial(cv, 120, 1150, 800, 700, (80, 255, 110), .22)
     radial(cv, 2440, 1150, 800, 700, (150, 90, 255), .30)
     # the front line

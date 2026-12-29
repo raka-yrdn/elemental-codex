@@ -1,8 +1,8 @@
-# Contents of Elemental Codex 1.1.0
+# Contents of Elemental Codex 2.0.0
 
 All credit for these mods and packs goes to their authors. Nothing below is re-hosted in this repository.
 
-## Add these 22 by hand
+## Add these 20 by hand
 
 They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact file name** and put it in the instance's `mods/` (or `resourcepacks/`) folder. **FTB Quests, FTB Library and FTB Teams are required** for the story.
 
@@ -19,19 +19,17 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [FTB Teams](https://www.curseforge.com/minecraft/search?class=mc-mods&search=FTB%20Teams) | All Rights Reserved | `ftb-teams-neoforge-2101.1.12.jar` |
 | [FTB Ultimine](https://www.curseforge.com/minecraft/search?class=mc-mods&search=FTB%20Ultimine) | All Rights Reserved | `ftb-ultimine-neoforge-2101.1.17.jar` |
 | [Gears Of Valor](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Gears%20Of%20Valor) | ARR | `gears_of_valor-neoforge-1.21.1-1.4.0.jar` |
-| [Ice And Fire Community Edition](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Ice%20And%20Fire%20Community%20Edition) | LGPL-3.0 | `IceAndFireCE-1.21.1-neoforge-2.2.3.jar` |
 | [Lootintegration Wda](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegration%20Wda) | ARR | `lootintegration_wda-1.8.jar` |
 | [Lootintegrations](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations) | ARR | `lootintegrations-1.21.1-4.9.jar` |
 | [Lootintegrations Ati](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations%20Ati) | ARR | `lootintegrations_ati-1.3.jar` |
 | [Lootintegrations Borninchaos](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations%20Borninchaos) | ARR | `lootintegrations_borninchaos-1.1.jar` |
-| [Lootintegrations Iceandfire](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations%20Iceandfire) | ARR | `lootintegrations_iceandfire-1.3.jar` |
 | [Lootintegrations Lootintegrations Bygonepillage](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations%20Lootintegrations%20Bygonepillage) | ARR | `lootintegrations_lootintegrations_bygonepillage-1.4.jar` |
 | [Lootintegrations Yungs](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Lootintegrations%20Yungs) | ARR | `lootintegrations_yungs-1.6.jar` |
+| [Macabre: Call of False Prophets](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Macabre%3A%20Call%20of%20False%20Prophets) | Academic Free License v3.0 | `macabre-1.0.1-neoforge-1.21.1.jar` |
 | [Simply Swords Reforged v2.1](https://www.curseforge.com/minecraft/search?class=texture-packs&search=Simply%20Swords%20Reforged%20v2.1) | see project page | `Simply Swords Reforged v2.1.zip` |
 | [The Aether](https://www.curseforge.com/minecraft/search?class=mc-mods&search=The%20Aether) | Assets: All Rights Reserved; Code: LGPL-3.0 | `aether-1.21.1-1.5.10-neoforge.jar` |
-| [Uranus](https://www.curseforge.com/minecraft/search?class=mc-mods&search=Uranus) | LGPL-3.0 | `uranus-3.0-1.21.1-neoforge.jar` |
 
-## Mods downloaded automatically (174)
+## Mods downloaded automatically (177)
 
 | Name | License | File |
 |---|---|---|
@@ -76,6 +74,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Cloth Config API](https://modrinth.com/project/cloth-config) | LGPL-3.0-only | `cloth-config-15.0.166-neoforge.jar` |
 | [Clumps](https://modrinth.com/project/clumps) | MIT | `Clumps-neoforge-1.21.1-19.0.0.1.jar` |
 | [Collective](https://modrinth.com/project/collective) | All-Rights-Reserved | `collective-1.21.1-9.7.jar` |
+| [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) | LGPL-3.0-only | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` |
 | [Continuity](https://modrinth.com/project/continuity) | LGPL-3.0-only | `continuity-3.0.0+1.21.neoforge.jar` |
 | [Controlling](https://modrinth.com/project/controlling) | MIT | `Controlling-neoforge-1.21.1-19.0.7.jar` |
 | [Create](https://modrinth.com/project/create) | Create-Mod-License | `create-1.21.1-6.0.10.jar` |
@@ -85,6 +84,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Create Slice & Dice](https://modrinth.com/project/slice-and-dice) | Custom | `sliceanddice-4.3.4-neoforge.jar` |
 | [Create: Copper & Zinc](https://modrinth.com/project/create-copper-zinc) | All-Rights-Reserved | `create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar` |
 | [Create: Curios Jetpack & Backtank](https://modrinth.com/project/create-curios-jetpack) | All-Rights-Reserved | `create_jetpack_curios-1.2.0-neoforge-1.21.1.jar` |
+| [Create: Ender Link](https://modrinth.com/project/create-ender-link) | MIT | `createenderlink-1.4.1+mc1.21.1-neoforge.jar` |
 | [Create: Power Loader](https://modrinth.com/project/create-power-loader) | MIT | `create_power_loader-2.0.5-mc1.21.1.jar` |
 | [Create: structures overhaul](https://modrinth.com/project/create-structures-overhaul) | MIT | `create_structures_overhaul-1.3.1-neoforge-1.21.1.jar` |
 | [Create: Ultimate Factory](https://modrinth.com/project/create-ultimate-factory) | All-Rights-Reserved | `create_ultimate_factory-2.2.4-neoforge-1.21.1.jar` |
@@ -99,6 +99,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Elytra Slot](https://modrinth.com/project/elytra-slot) | LGPL-3.0-or-later | `elytraslot-neoforge-9.0.2+1.21.1.jar` |
 | [Enchantment Descriptions](https://modrinth.com/project/enchantment-descriptions) | LGPL-2.1-only | `enchdesc-neoforge-1.21.1-21.1.11.jar` |
 | [Entity Culling](https://modrinth.com/project/entityculling) | tr7zw-Protective-License | `entityculling-neoforge-1.12.3-mc1.21.1.jar` |
+| [Eternal Starlight](https://modrinth.com/project/eternal-starlight) | MIT | `eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar` |
 | [Explorer's Compass](https://modrinth.com/project/explorers-compass) | CC-BY-NC-SA-4.0 | `ExplorersCompass-1.21.1-3.4.0-neoforge.jar` |
 | [Fancy Toasts | Better Advancements](https://modrinth.com/project/fancy-toasts) | MIT | `fancytoasts-1.6.1-neoforge-1.21.1.jar` |
 | [Fantasy Armor (Medieval Series)](https://modrinth.com/project/fantasy_armor) | All-Rights-Reserved | `fantasy-armor-1.3.1-1.21.1-neoforge.jar` |
@@ -133,7 +134,6 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Jade 🔍](https://modrinth.com/project/jade) | CC-BY-NC-SA-4.0 | `Jade-1.21.1-NeoForge-15.10.6.jar` |
 | [Jaden's Nether Expansion](https://modrinth.com/project/jadens-nether-expansion) | CC-BY-NC-ND-4.0 | `Jadens-Nether-Expansion-2.4.1.jar` |
 | [JourneyMap](https://modrinth.com/project/journeymap) | All-Rights-Reserved | `journeymap-neoforge-1.21.1-6.0.11.jar` |
-| [Jupiter](https://modrinth.com/project/jupiter) | LGPL-3.0-or-later | `jupiter-2.3.7-1.21.1-neoforge.jar` |
 | [Just Enough Items (JEI)](https://modrinth.com/project/jei) | MIT | `jei-1.21.1-neoforge-19.76.1.484.jar` |
 | [Just Enough Resources (JER)](https://modrinth.com/project/just-enough-resources-jer) | Dont-Be-a-Jerk | `JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar` |
 | [Just Zoom](https://modrinth.com/project/just-zoom) | DSMSLv3.1 | `justzoom_neoforge_3.1.0_MC_1.21.1.jar` |
@@ -145,6 +145,7 @@ They are not on Modrinth, so a `.mrpack` cannot fetch them. Download the **exact
 | [Legendary Monsters](https://modrinth.com/project/legendary-monsters) | All-Rights-Reserved | `legendary_monsters-2.2.4 MC 1.21.1.jar` |
 | [Let Me Despawn](https://modrinth.com/project/lmd) | LGPL-3.0-only | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` |
 | [Lionfish-API](https://modrinth.com/project/lionfish-api) | LGPL-3.0-only | `lionfishapi-3.1.jar` |
+| [Lithium](https://modrinth.com/project/lithium) | LGPL-3.0-only | `lithium-neoforge-0.15.4+mc1.21.1.jar` |
 | [Lodestone](https://modrinth.com/project/lodestonelib) | LGPL-3.0-only | `lodestone-1.21.1-1.8.2.jar` |
 | [Luki's Grand Capitals](https://modrinth.com/project/lukis-grand-capitals) | All-Rights-Reserved | `lukis-grand-capitals-1.1.3.jar` |
 | [MezzConfig](https://modrinth.com/project/mezzconfig) | MIT | `mezz_config-1.21.1-neoforge-0.7.6-standalone.jar` |

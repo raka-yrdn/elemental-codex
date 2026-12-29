@@ -1,0 +1,11 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "Private use"
+[[mods]]
+modId = "raka_stallguard"
+version = "1.3.0"
+displayName = "Raka Stall Guard"
+authors = "Raka"
+description = '''Stops the server from freezing while it waits for terrain that is not generated yet. Only the host needs it.'''
+[[mixins]]
+config = "raka_stallguard.mixins.json"

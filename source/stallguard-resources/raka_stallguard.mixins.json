@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "raka.stallguard.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PacketMixin", "PlayerMixin", "LevelMixin", "LevelAccessor", "EntityMixin", "HeightCacheMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
